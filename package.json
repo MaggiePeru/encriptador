@@ -1,0 +1,9 @@
+{
+  "name": "encriptador",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Encriptador de texto del desafío Alura Latam",
+  "scripts": {
+    "test": "node --test"
+  }
+}
