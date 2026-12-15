@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/MaggiePeru/encriptador/actions/workflows/ci.yml/badge.svg)](https://github.com/MaggiePeru/encriptador/actions)
 
-**Demo:** https://maggieperu.github.io/encriptador/ *(disponible cuando GitHub Pages esté activado)*
+**Demo:** https://maggieperu.github.io/encriptador/
 
 Aplicación web que **encripta y desencripta texto** reemplazando las vocales por claves. Desafío del bootcamp **Alura Latam** hecho con HTML, CSS y JavaScript puro.
 
